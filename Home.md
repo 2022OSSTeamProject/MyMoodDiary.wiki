@@ -1,4 +1,4 @@
-![](![pen-g1a86e09fb_1920](https://user-images.githubusercontent.com/97732494/165878160-47ed82fc-a47f-4363-8c5f-714891a734b2.jpg))
+![pen-g1a86e09fb_1920](https://user-images.githubusercontent.com/97732494/165878160-47ed82fc-a47f-4363-8c5f-714891a734b2.jpg)
 
 # 나만의 기분 일기장
 
