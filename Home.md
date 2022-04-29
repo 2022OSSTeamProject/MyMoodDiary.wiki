@@ -1,4 +1,6 @@
-![](https://pixabay.com/ko/photos/%ed%8e%9c-%ea%b3%b5%ec%b1%85-%eb%a9%94%eb%aa%a8%ec%9e%a5-%eb%8b%a4%ec%9d%b4%ec%96%b4%eb%a6%ac-4337524/)# 나만의 기분 일기장
+![](![pen-g1a86e09fb_1920](https://user-images.githubusercontent.com/97732494/165878160-47ed82fc-a47f-4363-8c5f-714891a734b2.jpg))
+
+# 나만의 기분 일기장
 
 안녕하세요. 
 하루의 일상을 남기는 나만의 작은 일기장을 개발하고 있는 21800059 김대석, 21800345 백건하 입니다.
