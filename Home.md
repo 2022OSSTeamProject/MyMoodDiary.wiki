@@ -12,7 +12,7 @@ CRUD 구조를 활용 및 실습을 위한 프로젝트로, 그 외 여러가지
 
 #### 1. 프로그램 설명
 
-#### 2. [함수 설명](https://github.com/2022OSSTeamProject/MyMoodDiary/tree/master/screenshots)<br>
+#### 2. [함수 설명](https://github.com/2022OSSTeamProject/MyMoodDiary/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 
 
 ### 제작자:
