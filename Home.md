@@ -14,7 +14,7 @@ CRUD 구조를 활용 및 실습을 위한 프로젝트로, 그 외 여러가지
 
 #### 2. [함수 설명](https://github.com/2022OSSTeamProject/MyMoodDiary/tree/master/screenshots)
 
-
+![ㅁ](https://github.com/2022OSSTeamProject/MyMoodDiary/blob/master/screenshots/1_CreatePost.PNG)
 
 ### 제작자:
 21800059 김대석
